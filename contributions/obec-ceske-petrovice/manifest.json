@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "license": "CC0-1.0",
+  "contributor": "obec-ceske-petrovice",
+  "generated_at": "2026-12-04T20:42:39+00:00",
+  "counts": {
+    "volumes": 18,
+    "landmarks": 125,
+    "readings": 650,
+    "verifications": 0,
+    "skipped_privacy": 0
+  },
+  "files": [
+    {
+      "path": "soa-zamrsk__scitani-1910-ceske-petrovice-prehled-obyvatelstv__21c27cde.jsonl",
+      "sha256": "5c23e3beff5fa0453951780f2384dc9ddeb0e262641389cae45a0fc0ec0c3d36",
+      "records": 148,
+      "volume_uid": "czarch:soa-zamrsk:01a84c3a-5bb8-407e-965f-59ab75ff1a6e"
+    },
+    {
+      "path": "soa-zamrsk__scitani-1910-ceske-petrovice-prehled-zvirectva-p__3cf9d72b.jsonl",
+      "sha256": "15f11ebe53d4a991d92582499c36c6dbfc4ada787e79bfbcb53922cba87a8b22",
+      "records": 2,
+      "volume_uid": "czarch:soa-zamrsk:0c1f8359-afa0-4db0-aa04-6ce26478596c"
+    },
+    {
+      "path": "soa-zamrsk__scitani-1869-ceske-petrovice-svazek-1__afd8a316.jsonl",
+      "sha256": "2bf39997415c6a8747fdf4ee171508e3edd709b57700263aed1787a7cabc28de",
+      "records": 17,
+      "volume_uid": "czarch:soa-zamrsk:197cb94c-11c1-46db-958e-17538da057dc"
+    },
+    {
+      "path": "soa-zamrsk__sign-23-6334__941b3e70.jsonl",
+      "sha256": "f1c93b09ae37fc742362604682f0dee1661d6fcf6b71566a6f8cf62550367633",
+      "records": 4,
+      "volume_uid": "czarch:soa-zamrsk:1f59fa32-e5b6-45ae-9230-e48356a6ed6f"
+    },
+    {
+      "path": "soa-zamrsk__sign-23-1__16aa88b8.jsonl",
+      "sha256": "b891effd58e4f8547cbde71798bfdfd85960ed32cf31b28e156a91b7409b381a",
+      "records": 328,
+      "volume_uid": "czarch:soa-zamrsk:1fe9c209-25bf-47d8-99b3-22adea3d960c"
+    },
+    {
+      "path": "soa-zamrsk__sign-8272__dcb5ff91.jsonl",
+      "sha256": "256c2cc9eeafef0ad4b06cc986ca67395255d961874e27f1f4cf3f46467bd599",
+      "records": 13,
+      "volume_uid": "czarch:soa-zamrsk:4ea680df-ad99-48b9-adbc-0a244f641f6d"
+    },
+    {
+      "path": "soa-zamrsk__scitani-1869-ceske-petrovice-svazek-2__3181b6e9.jsonl",
+      "sha256": "f309cbaf3029a43c215e0b53c3107624b65a6804ef7ff767a82e2c1217437339",
+      "records": 18,
+      "volume_uid": "czarch:soa-zamrsk:53fdd5ce-657b-4c09-a49d-4a5b17401057"
+    },
+    {
+      "path": "soa-zamrsk__sign-83-2__f278422b.jsonl",
+      "sha256": "c654e00ae2f64f8fdb657ad1c322346739986ac2e53eafd0c61b536ac054d2aa",
+      "records": 4,
+      "volume_uid": "czarch:soa-zamrsk:5cc6920c-e18d-4dd6-80c2-4ff282d9eadc"
+    },
+    {
+      "path": "soa-zamrsk__sign-109-2__67c4e819.jsonl",
+      "sha256": "5084c6c7e04dd3b0923baf3da9525da57696bc1068555176b107f1e23c7ffe46",
+      "records": 4,
+      "volume_uid": "czarch:soa-zamrsk:77b1c8ff-f67b-4d67-8a1a-0c175eeb84a2"
+    },
+    {
+      "path": "soa-zamrsk__sign-23-6333__78d4de30.jsonl",
+      "sha256": "5cf23faf1477f5bc5da60d822a491c8d0ff50f778c62444cade21c807893737b",
+      "records": 2,
+      "volume_uid": "czarch:soa-zamrsk:7e80add9-89ec-4014-ab66-eb594b7a3247"
+    },
+    {
+      "path": "soa-zamrsk__sign-83-1__adc17dbc.jsonl",
+      "sha256": "74ffe28180956df65ecb835747d843e8cce26acabeed1ed440aa5dccb30fafc8",
+      "records": 3,
+      "volume_uid": "czarch:soa-zamrsk:8892a7da-a31a-4a18-a59f-2df1b606c5be"
+    },
+    {
+      "path": "soa-zamrsk__sign-2-8336__66a95f71.jsonl",
+      "sha256": "c2093eff43a386125d3e12136eaf6e2222e200bb17b9ee573e12ebe91ea48a8a",
+      "records": 22,
+      "volume_uid": "czarch:soa-zamrsk:8dcb1638-0a4e-412c-a4de-64f58bdb7d1b"
+    },
+    {
+      "path": "soa-zamrsk__sign-23-8990__eb869136.jsonl",
+      "sha256": "f5f6abac8a39e9b8affa44e09c4b3faa26a08f5d4604eadf5f12ac266df3fbf6",
+      "records": 23,
+      "volume_uid": "czarch:soa-zamrsk:9cbebc69-9e44-4482-8bbd-7e3d4cfe6a9c"
+    },
+    {
+      "path": "soa-zamrsk__sign-23-3317__65909a2b.jsonl",
+      "sha256": "3fe9b6f707d1973b8c2686dfb43724887c6d738986a459f1d76970dca6b4e9fd",
+      "records": 14,
+      "volume_uid": "czarch:soa-zamrsk:a4a6c559-fb20-4edb-b346-3fe3f250a44f"
+    },
+    {
+      "path": "soa-zamrsk__sign-6376__5929ce2a.jsonl",
+      "sha256": "d724681113d8d61dc0fbdc200a47799da766dd539c86b1fcb06b5e9d62f7a856",
+      "records": 11,
+      "volume_uid": "czarch:soa-zamrsk:a863ff07-39ab-4fa9-806d-3f803a35b72d"
+    },
+    {
+      "path": "soa-zamrsk__sign-23-5__39f289d0.jsonl",
+      "sha256": "ac899e1e129887e699fc97fabc59ad98986d909b13070e4304c390ba3c92fe0c",
+      "records": 23,
+      "volume_uid": "czarch:soa-zamrsk:cb9cbdda-5e69-49d4-a2db-62e9b3987aae"
+    },
+    {
+      "path": "soa-zamrsk__scitani-1921-ceske-petrovice-inv-c-970__05cb2ac6.jsonl",
+      "sha256": "91e0061fe0f3811c38bc2b9cc052fa1fe5d70a81c418dfc0be1d0935197e5774",
+      "records": 146,
+      "volume_uid": "czarch:soa-zamrsk:f60944b0-189c-4af2-a4c9-705055a84f4e"
+    },
+    {
+      "path": "soa-zamrsk__sign-109-1__a5d5f13d.jsonl",
+      "sha256": "0fb0ec95874f4734b2b4c3bcb201f499e3a12467cf644027422707c4d1556054",
+      "records": 11,
+      "volume_uid": "czarch:soa-zamrsk:fd865aa0-64b3-40ab-b855-2d914eb6e360"
+    }
+  ]
+}

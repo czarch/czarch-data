@@ -1,0 +1,54 @@
+name: Validate Contributions & Privacy Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout czarch-data
+        uses: actions/checkout@v4
+
+      - name: Checkout czarch tool (czarch-commons)
+        uses: actions/checkout@v4
+        with:
+          repository: czarch/czarch-commons
+          path: .czarch_tool
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .czarch_tool/requirements.txt
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r .czarch_tool/requirements.txt
+
+      - name: Guard against forbidden binary scans or databases
+        run: |
+          python -X utf8 -c '
+          import pathlib, sys
+          forbidden = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".webp", ".pdf", ".db", ".sqlite", ".sqlite3", ".zip"}
+          bad = [
+              str(p) for p in pathlib.Path(".").rglob("*")
+              if p.is_file() and ".git" not in p.parts and ".czarch_tool" not in p.parts and p.suffix.lower() in forbidden
+          ]
+          if bad:
+              print("Forbidden files found:", bad)
+              sys.exit(1)
+          print("Binary/DB guard OK (0 forbidden files).")
+          '
+
+      - name: Validate contributions (Privacy Gate & JSONL schemas)
+        run: python -X utf8 .czarch_tool/czarch.py validate-contributions --dir contributions
+
+      - name: Dry-import contributions & verify consensus build
+        run: |
+          python -X utf8 .czarch_tool/czarch.py --db /tmp/czarch_ci.db import-contributions --dir contributions
+          python -X utf8 .czarch_tool/czarch.py --db /tmp/czarch_ci.db stats
+          rm -f /tmp/czarch_ci.db*

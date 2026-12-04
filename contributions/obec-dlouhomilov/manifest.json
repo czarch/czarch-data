@@ -1,0 +1,483 @@
+{
+  "schema": 1,
+  "license": "CC0-1.0",
+  "contributor": "obec-dlouhomilov",
+  "generated_at": "2026-12-04T20:42:38+00:00",
+  "counts": {
+    "volumes": 78,
+    "landmarks": 169,
+    "readings": 1029,
+    "verifications": 0,
+    "skipped_privacy": 0
+  },
+  "files": [
+    {
+      "path": "cuzk__uazk-cuzk-cisarsky-otisk-1834-k-u-lomigsdorf-sig__bd6d4e5a.jsonl",
+      "sha256": "d5b0d1ce925305a4b95cb4b9c671f5a59d3c911465a942c6d4de14d564ec4fb5",
+      "records": 3,
+      "volume_uid": "czarch:cuzk:uazk-cuzk-cisarsky-otisk-1834-k-u-lomigsdorf-sign-mor1026183"
+    },
+    {
+      "path": "mza-brno__mza-brno-fond-a-3-stavovske-rukopisy-zemske-desk__d4d1995e.jsonl",
+      "sha256": "6aade1e255e391e49d2360c5edee336b4dc4de2e99d8348e0d99ada26d83b104",
+      "records": 3,
+      "volume_uid": "czarch:mza-brno:inv-mza-brno-98"
+    },
+    {
+      "path": "mza-brno__mza-brno-fond-d-2-rektifikacni-akta-sign-141-cas__7f4f0585.jsonl",
+      "sha256": "326380e140b975946f14e33d6cb9a25aab4fb809c46309f0062a3483e8b0453e",
+      "records": 3,
+      "volume_uid": "czarch:mza-brno:mza-d2-sign-141"
+    },
+    {
+      "path": "za-opava__mza-brno-fond-d-1-lanove-rejstriky-sign-141-fol-__2d1e854d.jsonl",
+      "sha256": "883d817a9c743ae9e407ce9e8a21bec3ffb19cb94ff65eee5275329a4575f1ce",
+      "records": 6,
+      "volume_uid": "czarch:mza-brno:mza-d1-sign-141"
+    },
+    {
+      "path": "za-opava__o-z-i-o-i-z-dlouhomilov-19301949-inv-c-14834-sig__bc5f584d.jsonl",
+      "sha256": "6323645751dc42d05734e47223bf09ecb5a10fa25a275bb33dc59a05cf2a9b28",
+      "records": 76,
+      "volume_uid": "czarch:za-opava:29e3f91ac933f2f4:262ea947:14854cd873e:-7eb6"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1900-okresni-urad-zabreh-dlouhomilo__6e114f41.jsonl",
+      "sha256": "3e5d62f92811dee224ee5d8b9df7832762af38e2436798c77f9c8d698ab47283",
+      "records": 109,
+      "volume_uid": "czarch:za-opava:8dbb29d6-d345-11e2-ae15-0019d13f29db"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1857-okresni-urad-zabreh-dlouhomilo__c61e2f40.jsonl",
+      "sha256": "b5e330bf0362ea90d2871ded31ecf2ce74669c44d557dfdefafc0611ace0e08f",
+      "records": 13,
+      "volume_uid": "czarch:za-opava:91c1e53c-cd06-11e2-ae0e-0019d13f29db"
+    },
+    {
+      "path": "za-opava__gruntovni-hlavni-kniha-pozemkova-pro-ves-dlouhom__b6a21b7c.jsonl",
+      "sha256": "988916fe6630399b2fbc74813dbee20894c9c004f0eb5e9f5d4799783765b2b4",
+      "records": 14,
+      "volume_uid": "czarch:za-opava:9ddc16fe-0b41-4f44-bd51-766a100eb509"
+    },
+    {
+      "path": "za-opava__n-dlouhomilov-dolni-olesna-horni-olesna-18561863__760dc8a9.jsonl",
+      "sha256": "277082175dd13efc58c0c334b85badb7543797fcfee0f74709392b1836241091",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:be979cfa-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__zao-opava-pobocka-olomouc-farnost-dlouhomilov-si__91e3c0f1.jsonl",
+      "sha256": "614406955784c2a1e4fa68eb97f010605807322bc348674e7033eb5fc080587c",
+      "records": 8,
+      "volume_uid": "czarch:za-opava:be979dd6-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-z-i-o-i-z-dlouhomilov-18561888-inv-c-8363-sign__89b90f1b.jsonl",
+      "sha256": "e39efc6c90811ec244284add7c32edea0a321fba6f72ceb954ba7ec20b4e9880",
+      "records": 6,
+      "volume_uid": "czarch:za-opava:be979e58-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__zao-opava-pobocka-olomouc-farnost-dubicko-sign-z__ebe1fabf.jsonl",
+      "sha256": "26c4c1afd3bf275109b2aa7460516847a149394f567a7d4f5a7c3f1422d3fc5d",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:be97a52e-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-rohle-rohle-kamenna-nedvezi-obedne-benkov-horn__8cc2bc36.jsonl",
+      "sha256": "2e2143563fe2bdce7b756f1b8d04895dbe592501ffe21efc3308fdd165e4b385",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:be97b69a-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-i-o-lesnice-lesnice-lestina-brnicko-kolsov-str__f20bb787.jsonl",
+      "sha256": "95c763fd27cf1aefb861e24bd9a5e7cc1c126cf6a2c364fc512e9253c37e46da",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:be97f8b2-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__zao-olomouc-fond-okresni-urad-zabreh-scitani-185__d6fdf7f0.jsonl",
+      "sha256": "6e00c81e5a0cf21648c0c6412ff2009ca236cc8c444ebfc6efad4573c6f05afb",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1820-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__0babfce7.jsonl",
+      "sha256": "b338588f299747cbe3345451d5d8e388275965898e3bd42d9027c04da45c2552",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1840-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-scitani-lidu-1921-dlouhomilov-osada__02bce5da.jsonl",
+      "sha256": "d37f412e4d450f6f93389f094ceaf612356701fb3445fe672d617e4cbb8d0788",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1841-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-scitani-lidu-1921-dlouhomilov-osada__1d4ebde3.jsonl",
+      "sha256": "b4838dd8bf08e44798e0f4392b603f24fe0336b6d514332373da778d0e918d49",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1842-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__45141b61.jsonl",
+      "sha256": "084f012c0a4fc53dbef0a8430bcc6fd1eb52939ef93ca86ba3821c457e22fb96",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1845-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__5bed8619.jsonl",
+      "sha256": "7777e834cda86238f636168620a23675e4cacf17570a0a042852fd6b5dfeb262",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1848-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-scitani-lidu-1921-obec-dlouhomilov-__a8c1e9ad.jsonl",
+      "sha256": "053d7adfc74a1be064bca1042588e5505b65cdc41f3e618fc477b9d1b80dd5d7",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1849-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__07930431.jsonl",
+      "sha256": "ce3338829e9207c27888e35e27cd9d35215bf34d4175d90a59b2f30ae85c6121",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1850-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__030f663b.jsonl",
+      "sha256": "220f72de6c98021cb1d30aeaed1ba79f31c7dc1a9712a2256efbe85d398b2cf8",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1852-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__4268bf75.jsonl",
+      "sha256": "a202ccf7fd0a1e7bc48aa3dabe085fd1cc0a37d3f81dba60cf02d78a11cbd770",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:census-1853-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__64c419a1.jsonl",
+      "sha256": "dc154f0e244e1403612777da4f8ab5f101c38f7ad0c4a0319c47817e06816f93",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1854-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-scitani-lidu-1921-dlouhomilov-osada__0a26ecbb.jsonl",
+      "sha256": "b7981617b8f90fea9f02902ff9d01e36a3d29d39e2bf5ea16a8af50546402975",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1855-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__651cdbb2.jsonl",
+      "sha256": "e781f58c190208fc66b7d6de9e143e99d216ca81be6505aba362b28e24a59318",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1856-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__e890b76d.jsonl",
+      "sha256": "38cc614ddec5ad0e9cf4332944ed312aff29ec78285db3aee397206b2e257811",
+      "records": 7,
+      "volume_uid": "czarch:za-opava:census-1859-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-scitani-lidu-1921-dlouhomilov-cp-96__81e44abe.jsonl",
+      "sha256": "07bf24a6e8b07b16bcc3bec95349bcba5911db7a08cdd87a16cbe11ea6892e2b",
+      "records": 9,
+      "volume_uid": "czarch:za-opava:census-1860-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-matrika-zemrelych-zabreh-z-ii-10-st__b5f77816.jsonl",
+      "sha256": "8e6c8b545672f394f48148b613cbc5abccc0a052bd8f8017259a775019e5e71e",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:census-1862-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__7c58fc71.jsonl",
+      "sha256": "9766a7bde1035e4f0bd36a4546be37a0fb7827ce8ad00b98b4c5d88e6223d833",
+      "records": 5,
+      "volume_uid": "czarch:za-opava:census-1863-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__46afb223.jsonl",
+      "sha256": "a6aecbbaaa7057e154c5d47baf3c88eb9ec4274e99b23e876bab3d40a0f832b5",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1864-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__474bf811.jsonl",
+      "sha256": "e9913a3e50508fa0fbcef56b1ccdb95ee1c70cd70e17b9ca39a090c7f5b10321",
+      "records": 6,
+      "volume_uid": "czarch:za-opava:census-1865-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__d4182bbe.jsonl",
+      "sha256": "387ba08a3bc6facfbd9765204fc7aef300262423ade292cb88af483013c685b3",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1866-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__56b89a43.jsonl",
+      "sha256": "f86b2b8e9214e1ca90edc17a4280fd8deee4d1da1dca9e80256793c17616f3c1",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1868-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__78f55ef2.jsonl",
+      "sha256": "021f88d452ecdbe9be751aaf2669d43bf56b8e750b10145f174321c7b103d4eb",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1870-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__c7ab3e4a.jsonl",
+      "sha256": "059b87934ec28eeec59a48bfd880fd27e952c25cd16841b28135541bb44de1f0",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1871-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__5d9768ff.jsonl",
+      "sha256": "cb1c6cc4bcbd30fa6d60ca418c5ea7af5faf36e5378edb9c859aec526ef338b0",
+      "records": 5,
+      "volume_uid": "czarch:za-opava:census-1872-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__deac76b3.jsonl",
+      "sha256": "a503559992d556aaeeef77044ba654a4508b7fb5707539a2ff14041c946ebebd",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:census-1873-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__38025716.jsonl",
+      "sha256": "00144274ddec995f0a4df5e4edef521c51136bf8fbb8ae2d99fd992b4f396d6c",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1874-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__6da274fb.jsonl",
+      "sha256": "fa3690060931f5886c7000f536ffc0adaba0ada54250cc544b79860af9171cd7",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1876-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__cc72fe48.jsonl",
+      "sha256": "14942d2040a6b7f0ba51d8065335970722e88a120b9854b851049af37e450e5a",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1878-dlouhomilov"
+    },
+    {
+      "path": "za-opava__zao-olomouc-fond-okresni-urad-zabreh-scitani-189__c2593c38.jsonl",
+      "sha256": "3bc09e0dce26e9c1dedfd337e68605a788c4fe0a8bb6504b3f0df843ec92836c",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:census-1879-dlouhomilov"
+    },
+    {
+      "path": "za-opava__zao-scitani-1880-karton-330-snimek-0085__2de7f670.jsonl",
+      "sha256": "da41708e97364e6db28980db304a51ab55742f303818946a5b374363009c6d14",
+      "records": 108,
+      "volume_uid": "czarch:za-opava:census-1880-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__abbf2721.jsonl",
+      "sha256": "6abc2bd7f49065840fbbdeb8c7f34d3dc7de6eb0803afa66b49fc612b0be8314",
+      "records": 5,
+      "volume_uid": "czarch:za-opava:census-1881-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__47637584.jsonl",
+      "sha256": "0dcf3724e4016f9c68b0c42cf3f792749d4fb2bb4f4c68a33c5f8ad1b98b34fd",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:census-1882-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__e7de73b9.jsonl",
+      "sha256": "6f1145a4ee798ad5afd8f31ca06689e190ac861aba7f36c995680cdae59ab015",
+      "records": 6,
+      "volume_uid": "czarch:za-opava:census-1883-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__dc682b3e.jsonl",
+      "sha256": "d7d740de0994892e8e238a776d2fb0d8421fcad45994508512b344df4b1799aa",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1884-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__3e479c79.jsonl",
+      "sha256": "66e709ec9677edc02e0482121be27d83c3a24f049b9fc6c88a1086215a04ad18",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:census-1885-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__f03cf7eb.jsonl",
+      "sha256": "5c3aeaf85715a044ab4c5250494df824488b02c46636a1ed0834886237b6cf4b",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1886-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__c9d1d85e.jsonl",
+      "sha256": "a7b521b4fd02f32547b81dadccd36df99ba4acee42e2b82cbd5e544247cd3ddf",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:census-1887-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__9d75efcf.jsonl",
+      "sha256": "cceffc9849acd6567e26c5b832a09966d85b38982783b95a9dafe33875271e31",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1888-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-scitani-lidu-1921-dlouhomilov-osada__d3ad7350.jsonl",
+      "sha256": "f2a8e0b1f06a58c34689e8bbe6a87ebcb528b6a6daea3178cde391b10b3ca42f",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1889-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__795f2b0b.jsonl",
+      "sha256": "7c1a3fdbd134b89694447394dc0a839a22b7a54dc25533a230e9305e5266a8fd",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:census-1891-dlouhomilov"
+    },
+    {
+      "path": "za-opava__zao-olomouc-fond-okresni-urad-zabreh-scitani-lid__88432c15.jsonl",
+      "sha256": "1fe18a2bc4339b5a1a481caa4db6ece53b0764d67ba849cd7df7ced89dc6e188",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1892-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__de080c54.jsonl",
+      "sha256": "2c9480662c87dddc9664a9994d70b630248f51a66ba42cccf220169f7b63b06b",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1893-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-zao-opava-scitani-lidu-1900-benkov-__4351963e.jsonl",
+      "sha256": "db68905cb9e82eb6bc2d329a97b827826ae51605bd9d81306ae428e89d40081d",
+      "records": 44,
+      "volume_uid": "czarch:za-opava:census-1900-benkov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__8ecd3ff0.jsonl",
+      "sha256": "4e7ed40cfdbc0f7d83e74f70d8b2c734e7ff559767b6037980117f7ea3fb93af",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1905-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-scitani-lidu-1910-politicky-okres-s__c021f5a5.jsonl",
+      "sha256": "f24b2d94a32768306ee93098828d1828373cdc6f7c2b6c2ff69e40cfaabc9bce",
+      "records": 46,
+      "volume_uid": "czarch:za-opava:census-1910-benkov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-fond-osp-zabreh-scitani-lidu-1921-o__0b58998d.jsonl",
+      "sha256": "fb7f60e848f69eb6e841fb2c7dcd402b5bbaf25b3859c45e9d6c412462bdf634",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:census-1914-dlouhomilov"
+    },
+    {
+      "path": "za-opava__soka-sumperk-scitani-lidu-1921-soudni-okres-sump__e0fce86f.jsonl",
+      "sha256": "371efbbf7d0ef28b0f464f81c25e4f0315a8f46af638af098d5d660669295095",
+      "records": 46,
+      "volume_uid": "czarch:za-opava:census-1921-benkov"
+    },
+    {
+      "path": "za-opava__gruntovni-hlavni-kniha-pozemkova-pro-vystavnicke__a8ea0221.jsonl",
+      "sha256": "cd8691883e688a76c107c5bc1685b6104a81b7848f63a066b019e7eaf1b7961f",
+      "records": 8,
+      "volume_uid": "czarch:za-opava:d2b0d17b-5e81-4076-99a4-c71f0074b46b"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1921-okresni-urad-zabreh-dlouhomilo__966dfda9.jsonl",
+      "sha256": "4121c8b61ed72be086e571dafa5d4e8119a7660aecca3085593ab82dcbff388f",
+      "records": 202,
+      "volume_uid": "czarch:za-opava:d36c5f62-da62-11e2-ae1c-0019d13f29db"
+    },
+    {
+      "path": "za-opava__o-z-i-o-i-z-dlouhomilov-18891929-inv-c-11248-sig__5b35cb0b.jsonl",
+      "sha256": "5e82b3a453d1b90c9791ca27b7fc9a6d8fcd565aaa09aea37f6d7829e4af2859",
+      "records": 25,
+      "volume_uid": "czarch:za-opava:dd4acd7737c68136:35b157ca:120f9b45c5a:-7333"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1869-okresni-urad-zabreh-dlouhomilo__ce27a653.jsonl",
+      "sha256": "1bc029d7521e0cf2aafcf12c389da7ee41428367bcf8ae77d0a1012c8f036054",
+      "records": 13,
+      "volume_uid": "czarch:za-opava:ecb9e72e-cdd2-11e2-ae0f-0019d13f29db"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1910-okresni-urad-zabreh-dlouhomilo__42f4eee9.jsonl",
+      "sha256": "7c2b8db12cd4b81f5d8a05922213926775f77fcda636a49da83661e614bf5237",
+      "records": 195,
+      "volume_uid": "czarch:za-opava:f54c897c-d72e-11e2-ae19-0019d13f29db"
+    },
+    {
+      "path": "za-opava__gruntovni-kniha-pro-vsi-dlouhomilov-a-medelske-r__6947aabf.jsonl",
+      "sha256": "47a6bae3bd5a8036bc8010f6feb85106a9c873b16e3ac8ef42450aed843d7f51",
+      "records": 10,
+      "volume_uid": "czarch:za-opava:fd199a85-9476-40cb-aa02-437c07279d9d"
+    },
+    {
+      "path": "za-opava__zao-olomouc-fond-velkostatek-zabreh-nad-1549-gru__62e8cad7.jsonl",
+      "sha256": "369a79bb58042dc63c28629b950f9e1d9a92b48c3a753b66e8218516a9598dce",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:grunt-benkov-1617-1879"
+    },
+    {
+      "path": "za-opava__inv-c-1560__58f6a944.jsonl",
+      "sha256": "4734fb7d2ea074f041f0da39e5ee96ac16aed2da4cc75f1a7dbe4114c5b55c79",
+      "records": 114,
+      "volume_uid": "czarch:za-opava:inv-za-opava-1560"
+    },
+    {
+      "path": "za-opava__inv-c-934__ff7af0f4.jsonl",
+      "sha256": "161a830f7e3fdd02de7929ea0301ef60904014fd4cbfeb0e98784bbafb9ff7a1",
+      "records": 45,
+      "volume_uid": "czarch:za-opava:inv-za-opava-934"
+    },
+    {
+      "path": "za-opava__s-kohout-2009-s-2021-zao-olomouc-ako-sign-g1-kt-__87a8cb69.jsonl",
+      "sha256": "929ac1422566d2f81c4967ff3fd1f7c46475778b7427e3e64b765493238fd25a",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:s-kohout-2009-s-2021-zao-olomouc-ako-sign-g1-kt-4617"
+    },
+    {
+      "path": "za-opava__zao-opava-sbirka-matrik-farnost-zabreh-sign-za-i__e2dd32d3.jsonl",
+      "sha256": "c2725374a1de1258d988967b2bd7346e015030cdf958670da886554e99498bb5",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:sig-za-opava-za-i-1"
+    },
+    {
+      "path": "za-opava__zao-olomouc-urbar-1585-str-8081-mza-brno-d-2-sig__90f59135.jsonl",
+      "sha256": "c9cdd694239682f9fddfed0e204a64cc2d6abe9e3a40733ac2243304744364bb",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:zao-olomouc-urbar-1585-str-8081-mza-brno-d-2-sign-141-1-fol-"
+    },
+    {
+      "path": "za-opava__zao-opava-pobocka-olomouc-fond-velkostatek-zabre__5a6c5f06.jsonl",
+      "sha256": "4a40d59cdc20062c3b3f67334726d23a5d8b5b35e99edb2b9de419cc460547c4",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:zao-opava-pobocka-olomouc-fond-velkostatek-zabreh-nad-1549-p"
+    },
+    {
+      "path": "za-opava__zao-opava-sbirka-matrik-farnost-dlouhomilov-sign__975bc0cc.jsonl",
+      "sha256": "728e25d85b58314cfa11e43f2249c85851e678b98c728202f847f8da9e709852",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:zao-opava-sbirka-matrik-farnost-dlouhomilov-sign-zu-ii-10"
+    },
+    {
+      "path": "za-opava__zao-opava-sbirka-matrik-farnost-dlouhomilov-sign__4824f0a5.jsonl",
+      "sha256": "132aff8bac9e20c492d83ac8a069814db425c2cea8a8c540a332b6b7d3d6ca7c",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:zao-opava-sbirka-matrik-farnost-dlouhomilov-sign-zu-ii-10-sn"
+    },
+    {
+      "path": "za-opava__zao-opava-sbirka-matrik-farnost-dlouhomilov-sign__c39af9f3.jsonl",
+      "sha256": "fbe45aa408093736a961ed6be14da0b8a969790db2d1cf02b37c668df0d93149",
+      "records": 5,
+      "volume_uid": "czarch:za-opava:zao-opava-sbirka-matrik-farnost-dlouhomilov-sign-zu-ii-7-sni"
+    },
+    {
+      "path": "za-opava__zao-opava-sbirka-matrik-sign-zu-ii-7-snimek-92__7c5851f5.jsonl",
+      "sha256": "0632e33732683ab2c21dba81f0e78088f0313d7d4f382d98bea3b8d51d9772ea",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:zao-opava-sbirka-matrik-sign-zu-ii-7-snimek-92"
+    }
+  ]
+}

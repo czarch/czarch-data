@@ -1,0 +1,435 @@
+{
+  "schema": 1,
+  "license": "CC0-1.0",
+  "contributor": "rodokmen-kb",
+  "generated_at": "2026-12-04T20:42:40+00:00",
+  "counts": {
+    "volumes": 70,
+    "landmarks": 277,
+    "readings": 119,
+    "verifications": 0,
+    "skipped_privacy": 0
+  },
+  "files": [
+    {
+      "path": "amo-ostrava__scitani-lidu-1921-zabreh-nad-odrou-osada-hulvaky__9fd10bee.jsonl",
+      "sha256": "23454971b5907384c64bdcb992060d4221643fda527270c10d88056664cb7688",
+      "records": 3,
+      "volume_uid": "czarch:amo-ostrava:b7fd1e94-2409-11eb-b794-000c29d8b843"
+    },
+    {
+      "path": "mza-brno__o-rozna-a-obce-farnosti-18921937-kniha-16183__b1518bb4.jsonl",
+      "sha256": "28a083cf9f175b5c0e4eb7df735c4fac2770015a3c2af65b5f86c1eb46f4f858",
+      "records": 7,
+      "volume_uid": "czarch:mza-brno:11261"
+    },
+    {
+      "path": "mza-brno__n-bucovice-17201782-c-knihy-12429__26b87a33.jsonl",
+      "sha256": "465011117cd8c10e61d6dcf2642f2db15f6c81726b7ea1e726fb695c57471669",
+      "records": 3,
+      "volume_uid": "czarch:mza-brno:1190"
+    },
+    {
+      "path": "mza-brno__o-bucovice-17831832-c-knihy-12448__1f0af1d1.jsonl",
+      "sha256": "57bc7252314e8994550b5a543ed88b331150ae30a47a7857cf01779217b2df33",
+      "records": 3,
+      "volume_uid": "czarch:mza-brno:1212"
+    },
+    {
+      "path": "mza-brno__n-bystrice-nad-pernstejnem-bratrusin-18291843-kn__2704fa45.jsonl",
+      "sha256": "767fcaedf9a9d1613bd39ed73ff035e44897cb8c37de0dca7f04c8bc1184376b",
+      "records": 4,
+      "volume_uid": "czarch:mza-brno:4823"
+    },
+    {
+      "path": "mza-brno__n-bystrice-nad-pernstejnem-venkovske-obce-186518__db82b986.jsonl",
+      "sha256": "5f15fc1c5743fd7406a7f1687c0b71c81a8d8ef462a0b51169970de0c8d630b8",
+      "records": 6,
+      "volume_uid": "czarch:mza-brno:5035"
+    },
+    {
+      "path": "mza-brno__z-i-z-konice-18251842-c-knihy-9121__1d11923d.jsonl",
+      "sha256": "9c641a87c85cd782894e2f9e464363f147b0cd562019a8f83e515d67661aa620",
+      "records": 5,
+      "volume_uid": "czarch:mza-brno:5745"
+    },
+    {
+      "path": "mza-brno__n-o-z-rozna-17551784-kn-16170__062969a1.jsonl",
+      "sha256": "027e7856e1c635ba68067d3cb8a9c9af5f314d98130348f09f23ae32821c1012",
+      "records": 4,
+      "volume_uid": "czarch:mza-brno:7008"
+    },
+    {
+      "path": "mza-brno__n-rozna-a-obce-farnosti-17841831-kniha-16171__b9224b57.jsonl",
+      "sha256": "a2e489ee520243f29cf9f73e565f15de1a768cbd066b13fcb93380edb077c1b4",
+      "records": 12,
+      "volume_uid": "czarch:mza-brno:7009"
+    },
+    {
+      "path": "mza-brno__n-rozna-bukov-dvoriste-josefov-sucha-louka-jablo__c997db5f.jsonl",
+      "sha256": "e3ac4bdd6b4c5905dfc8add0642f02a983fa30513988666bc467be8118d95c52",
+      "records": 7,
+      "volume_uid": "czarch:mza-brno:7011"
+    },
+    {
+      "path": "mza-brno__o-rozna-a-obce-farnosti-17841854-kniha-16179__d029a379.jsonl",
+      "sha256": "ce763701614d00148addfbc05156ce3af41ba585a5adfc6730ce2f166c888ccf",
+      "records": 9,
+      "volume_uid": "czarch:mza-brno:7015"
+    },
+    {
+      "path": "mza-brno__o-rozna-a-obce-farnosti-18551891-kniha-16180__5e492882.jsonl",
+      "sha256": "0b688a407afbe0438ec46c11d8fc5351c697c34448e235ffacda702b1522f82b",
+      "records": 7,
+      "volume_uid": "czarch:mza-brno:7017"
+    },
+    {
+      "path": "mza-brno__n-strazek-a-obce-farnosti-18651902-kniha-16245__f120f86b.jsonl",
+      "sha256": "c272b9959ab5f1e424bc3ea9dfbd2b833c35fad14ad975ec280dae911d5259f4",
+      "records": 10,
+      "volume_uid": "czarch:mza-brno:7084"
+    },
+    {
+      "path": "mza-brno__o-stepanov-nad-svratkou-a-obce-farnosti-18581878__71d79f66.jsonl",
+      "sha256": "41fb46a3310ef97241b6521d9074101aed535ca996355b1ba013d2573c6d0434",
+      "records": 6,
+      "volume_uid": "czarch:mza-brno:7135"
+    },
+    {
+      "path": "mza-brno__book-mza-brno-12448__593d8220.jsonl",
+      "sha256": "752d0643ec3e97faa94c00d0267c609fb41b2591a0632a0f1ed8adaf427c13cf",
+      "records": 3,
+      "volume_uid": "czarch:mza-brno:book-mza-brno-12448"
+    },
+    {
+      "path": "mza-brno__book-mza-brno-7456__f4ec52bb.jsonl",
+      "sha256": "e2abb2511fdf6b380765be8eaf8654b71ba9c08c1d7ed37dd2aaa02c81c3e5a2",
+      "records": 2,
+      "volume_uid": "czarch:mza-brno:book-mza-brno-7456"
+    },
+    {
+      "path": "za-opava__hlavni-kniha-pozemkova-pro-ves-dlouhomilov-grund__78bc54ec.jsonl",
+      "sha256": "bd83121e1c19391dd4e5a73ecaadcea95c711ef2b1fef38fdd24d88e2948b346",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:1e4e1a1d-0dbb-4c4d-957c-9d32bd8c405f"
+    },
+    {
+      "path": "za-opava__o-i-o-barnov-bernhau-18721929-tom-ii__28f0120a.jsonl",
+      "sha256": "aa530cbd62be913fc5b39c8936152431b8df5886bb63474461bc204b4151be91",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:29e3f91ac933f2f4:-2641c770:149084a24a7:-7e8d"
+    },
+    {
+      "path": "za-opava__z-i-z-heltinov-lubomer-spalov-19111941-sv-v__659e360d.jsonl",
+      "sha256": "320fa4405883e6a9421b3afe60c8c472b3531a8b3f34014d15474441a6fb4447",
+      "records": 10,
+      "volume_uid": "czarch:za-opava:29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7ef6"
+    },
+    {
+      "path": "za-opava__o-i-o-heltinov-lubomer-spalov-18911937-sign-od-x__8ab2d50f.jsonl",
+      "sha256": "bb9c517b9be5789811a4bc16c91808a619602e09356edf27ab587f31c7e975ae",
+      "records": 6,
+      "volume_uid": "czarch:za-opava:29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7ef8"
+    },
+    {
+      "path": "za-opava__z-i-z-bratrusov-17841936-inv-c-11657-sign-su-iii__0286976d.jsonl",
+      "sha256": "ef48f9d803ee1cc5fd49f55f93b83908dbcb04ad0e211cdb40102dad11a5efed",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:29e3f91ac933f2f4:-46dc1ec8:1360587349b:-7ffc"
+    },
+    {
+      "path": "za-opava__n-bratrusov-18841910-inv-c-11315-sign-su-iii-3__eb2fdb26.jsonl",
+      "sha256": "d4819be89e7e00fc93010e35654080139de43b54ed20f3d257b68df42cff76e8",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:29e3f91ac933f2f4:1fecff92:134458be1fe:-7ff9"
+    },
+    {
+      "path": "za-opava__o-z-i-o-i-z-dlouhomilov-19301949-inv-c-14834-sig__bc5f584d.jsonl",
+      "sha256": "91346944c79c4cddbcacf11bd546cec5c187d7ee590d9b649e3c8db9ba2182ee",
+      "records": 11,
+      "volume_uid": "czarch:za-opava:29e3f91ac933f2f4:262ea947:14854cd873e:-7eb6"
+    },
+    {
+      "path": "za-opava__o-lesnice-fara-19081939-inv-c-12328-sign-za-vi-1__e25aaecb.jsonl",
+      "sha256": "59eec7f65103414606270451b414f9d6c2d79c86acfd3de139a4affdf378cdc0",
+      "records": 11,
+      "volume_uid": "czarch:za-opava:29e3f91ac933f2f4:262ea947:14854cd873e:-7ebb"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1921-okresni-urad-zabreh-lestina-cp__41ba6ba1.jsonl",
+      "sha256": "e5cc387427b82c3bc5e6ea36bc20de35d8afa2fdf6db841ebcc71935750ba54e",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:3759cdaa-dc95-11e2-ae1d-0019d13f29db"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1900-okresni-urad-zabreh-dlouhomilo__6e114f41.jsonl",
+      "sha256": "fd6c289604c42b3778e4d5bc4cc187e46038dc3e2d219c23ecb3026be555ceb9",
+      "records": 7,
+      "volume_uid": "czarch:za-opava:8dbb29d6-d345-11e2-ae15-0019d13f29db"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1857-okresni-urad-zabreh-dlouhomilo__c61e2f40.jsonl",
+      "sha256": "7d1f62dcd058cffba6ff3a9dd7e4ffd6d88b3941a720780e467680819eaf33d5",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:91c1e53c-cd06-11e2-ae0e-0019d13f29db"
+    },
+    {
+      "path": "za-opava__gruntovni-hlavni-kniha-pozemkova-pro-ves-dlouhom__b6a21b7c.jsonl",
+      "sha256": "bfc73114c3205dd8ae7ca03611291066c6f05f20e8ac20f502ed7aef085a5162",
+      "records": 19,
+      "volume_uid": "czarch:za-opava:9ddc16fe-0b41-4f44-bd51-766a100eb509"
+    },
+    {
+      "path": "za-opava__n-brezova-grucovice-janci-jelenice-leskovec-lesn__ba869ee7.jsonl",
+      "sha256": "fadd76b4d22e3d70673ee94614c00fbd2df58aa6cad8b0b5694137dc5a3ba714",
+      "records": 12,
+      "volume_uid": "czarch:za-opava:be8461e4-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-brezova-grucovice-janci-jelenice-leskovec-lesn__b7a30ef2.jsonl",
+      "sha256": "8b5f744424b0b9af2c062d57af62c2949e99587af38f6f969e0ada6e8b936f8c",
+      "records": 19,
+      "volume_uid": "czarch:za-opava:be84625c-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-fary-brezova-18361884-sign-hr-ii-14__c60e7cf8.jsonl",
+      "sha256": "d278fc1f101a786939dfe6f659cee3b309ebaae11f0abd384d53531ed3a3de99",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:be84634c-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-vrchy-fara-vrchy-i-valterovice-waltersdorf-184__8607bf16.jsonl",
+      "sha256": "6cd98e5de3f287cf8938d9ebcf49006f4011c8cac4727938bef832504b20ecd0",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:be857fca-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-i-n-klokocuvek-klein-glockersdorf-18151868-sig__f15b20c2.jsonl",
+      "sha256": "54952079653da0d50cf1d5e6d910f22181d35453eefc62df1e3a0e198847dda5",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:be882f68-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-i-o-brezova-grucovice-janci-jelenice-leskovec-__fe95285e.jsonl",
+      "sha256": "5a6254bc2accd66a8dae1b6af1459a00d26ea5d75df1c6451b912df092cda46f",
+      "records": 14,
+      "volume_uid": "czarch:za-opava:be8ea550-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-i-o-bratrusov-17841892-inv-c-7813-sign-su-iii-__65112329.jsonl",
+      "sha256": "f22d470fd8f5babfc5f4ed3cb6373c38ca09d6fc13cacd206ba67019a6dfeb75",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:be934c54-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-spalov-18511883-sv-iv__d22369fe.jsonl",
+      "sha256": "fcf65b501c7b80ee14c77e59dfeaf4542fa4aea9b92662446f5e480bdd31a545",
+      "records": 15,
+      "volume_uid": "czarch:za-opava:be949974-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-i-o-heltinov-lubomer-spalov-18451890-tom-iv__4aa9d72d.jsonl",
+      "sha256": "690b5a31cfc3f35b3789752b923f833176bcfdc13737916c07c2b19d8a37e2eb",
+      "records": 14,
+      "volume_uid": "czarch:za-opava:be949a32-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-heltinov-lubomer-spalov-17841844-sign-od-xi-7__7bd08d3c.jsonl",
+      "sha256": "027cf74985008f1ff20956e548880fd1cfe8d8ab6fc8680d8f81e383c5976bce",
+      "records": 8,
+      "volume_uid": "czarch:za-opava:be949b0e-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-spalov-18121850-tom-iii-sign-od-xi-4__5dd8c5d3.jsonl",
+      "sha256": "6d8ce23cc2fce90eaedaf818390906d034e38e0490977536f8c017bdd52d18f6",
+      "records": 10,
+      "volume_uid": "czarch:za-opava:be949d02-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-heltinov-lubomer-spalov-17841812-sign-od-xi-3-__5408c49f.jsonl",
+      "sha256": "f03c00799a58d396b4db7ae9b1cd7fcd46c2cef27a07d525cc21bb3c4fb93bd2",
+      "records": 7,
+      "volume_uid": "czarch:za-opava:be949d70-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-i-o-potstat-bodenstadt-17861856-sign-od-vii-12__0b5f12a7.jsonl",
+      "sha256": "b971bc0816cd1aa4319d21d8ae83015da1e512bc9b7b91b8bc02114595ec12cc",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:be94aeb4-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-dlouhomilov-dolni-olesna-horni-olesna-18561863__760dc8a9.jsonl",
+      "sha256": "466e71bad928b8c920ce9274878f7643b35631d6c3b061ec0dc243b826a0a54f",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:be979cfa-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-dlouhomilov-18541890-inv-c-8064-sign-za-ii-3__55624c89.jsonl",
+      "sha256": "37cc8ecf228dffc57480963778f56fd5563f0381360206de64a88f3c0a4d400c",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:be979d68-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-z-i-o-i-z-dlouhomilov-18561888-inv-c-8363-sign__89b90f1b.jsonl",
+      "sha256": "68126e6295ee46d06fab1861a00dd3a1511972bacb573c3bcf92e594e22a6577",
+      "records": 7,
+      "volume_uid": "czarch:za-opava:be979e58-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__z-o-n-dubicko-benkov-bohuslavice-brnicko-dlouhom__eb71665f.jsonl",
+      "sha256": "d3602c77a8d26fa0b95c84f64839ea331a0ee4bcd506d402b15797935e381229",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:be97a5e2-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-i-n-dubicko-bohuslavice-brnicko-dubicko-hrabov__e84ce996.jsonl",
+      "sha256": "05b5fbbb12d4562f8b0871beda2125bb992e1ea06475010ff538ff1d68ffcfa1",
+      "records": 13,
+      "volume_uid": "czarch:za-opava:be97a678-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-dubicko-benkov-bohuslavice-brnicko-dlouhomilov__83bbd154.jsonl",
+      "sha256": "5f06bc7ce4c6db27501f29eea434b614227ab79ad319ef0ac8f95625334d2d93",
+      "records": 7,
+      "volume_uid": "czarch:za-opava:be97a90c-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-i-n-lesnice-brnicko-kolsov-lesnice-lestina-str__da49cb03.jsonl",
+      "sha256": "2a939df3b01330e9b00d715efb26c33e782b1bfa6bd23c423f457bfa538606e1",
+      "records": 5,
+      "volume_uid": "czarch:za-opava:be97adee-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-i-n-lesnice-lestina-brnicko-kolsov-strupsin-18__5dc74eb4.jsonl",
+      "sha256": "2d93d8c77ed4e8f40539b3fa548fbf9d487d2485dfc0db9cfbc6fae951dc2d49",
+      "records": 11,
+      "volume_uid": "czarch:za-opava:be97aee8-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-i-o-lesnice-lestina-brnicko-18701895-inv-c-839__3afb8656.jsonl",
+      "sha256": "6f5ba82d6eb7d6b9af4019925925de840b00370f60d3e9475ad9525f0b6410da",
+      "records": 7,
+      "volume_uid": "czarch:za-opava:be97afec-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__z-i-z-lesnice-lesnice-lestina-brnicko-kolsov-str__aa66db0e.jsonl",
+      "sha256": "d1f5eec867851d0af2a4f8ef25c933dda8288676549dc97e25929cafe0cc2999",
+      "records": 12,
+      "volume_uid": "czarch:za-opava:be97b0f0-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__z-i-z-lesnice-lestina-brnicko-kolsov-strupsin-18__4e6e6a28.jsonl",
+      "sha256": "6eab597323bd3089492a256ef21c6892a3de498f9faaed32e7a642b1cada262d",
+      "records": 9,
+      "volume_uid": "czarch:za-opava:be97b17c-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-chromec-lestina-postrelmov-sudkov-18341864-inv__dab686b0.jsonl",
+      "sha256": "800f99ad29d731e178be34320359b46e3203729e71d7e0795c6c61d9cd079e8e",
+      "records": 6,
+      "volume_uid": "czarch:za-opava:be97b370-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-chromec-kolsov-lestina-postrelmov-sudkov-17841__f111f864.jsonl",
+      "sha256": "d21cdd4a47db1c44527dff1e4dad184244b5eb1284d76adece2f52cfe1edd44f",
+      "records": 5,
+      "volume_uid": "czarch:za-opava:be97b3e8-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__n-rohle-rohle-kamenna-nedvezi-obedne-benkov-horn__8cc2bc36.jsonl",
+      "sha256": "77ed6a8cf871cdf8b2da8211feb600d66e302b5d28c2cd8a20c65e3005124453",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:be97b69a-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-i-o-rohle-benkov-dlouhomilov-dolni-a-horni-ole__3dcdda25.jsonl",
+      "sha256": "cb21e771cee022347c27af7f80da54bab2a5cf90d9129e8f0880cdd651ff5988",
+      "records": 6,
+      "volume_uid": "czarch:za-opava:be97b988-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__o-i-o-lesnice-lesnice-lestina-brnicko-kolsov-str__f20bb787.jsonl",
+      "sha256": "32954510d93f261482c120be44e47ae316ec39518ac2438130a361d5c8c48bd7",
+      "records": 8,
+      "volume_uid": "czarch:za-opava:be97f8b2-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__z-spalov-18681910-tom-iv__06104d32.jsonl",
+      "sha256": "0571ccd792485c5d60f499be3852de556665bbd8d6818f246b8433e224db19d0",
+      "records": 9,
+      "volume_uid": "czarch:za-opava:be987706-f13c-102f-8255-0050568c0263"
+    },
+    {
+      "path": "za-opava__gruntovni-hlavni-kniha-pozemkova-pro-vystavnicke__a8ea0221.jsonl",
+      "sha256": "84ab0c292c6211cc6905466877d2da122b1a7dd6ac8fc3226b16acc3c464e1a1",
+      "records": 9,
+      "volume_uid": "czarch:za-opava:d2b0d17b-5e81-4076-99a4-c71f0074b46b"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1921-okresni-urad-zabreh-dlouhomilo__966dfda9.jsonl",
+      "sha256": "412c6018486e5790aa9c4338cc7066dd379b35f84cbc03070aab513e093db0b5",
+      "records": 5,
+      "volume_uid": "czarch:za-opava:d36c5f62-da62-11e2-ae1c-0019d13f29db"
+    },
+    {
+      "path": "za-opava__n-lestina-kolsov-strupsin-18871907-inv-c-11249-s__58d310a8.jsonl",
+      "sha256": "f31b4335220aecffee4d192b58a1f964ddf6c8fe871b8c8947eac41b9d5cace8",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:dd4acd7737c68136:35b157ca:120f9b45c5a:-7330"
+    },
+    {
+      "path": "za-opava__o-z-i-o-i-z-dlouhomilov-18891929-inv-c-11248-sig__5b35cb0b.jsonl",
+      "sha256": "f982d4cb7dcaade462fa1345db0275a2f232e6381d38350af39a9580fc1e4fec",
+      "records": 11,
+      "volume_uid": "czarch:za-opava:dd4acd7737c68136:35b157ca:120f9b45c5a:-7333"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1869-okresni-urad-zabreh-dlouhomilo__ce27a653.jsonl",
+      "sha256": "ca4d45d0c765dae2d17b68fbbb7ac18fff74aed201e65af0a925dec5d368cd87",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:ecb9e72e-cdd2-11e2-ae0f-0019d13f29db"
+    },
+    {
+      "path": "za-opava__scitani-lidu-1910-okresni-urad-zabreh-dlouhomilo__42f4eee9.jsonl",
+      "sha256": "b6cb94fd04922ec5749c98682375bc1dd7a23883a657ef7decde4d33e25af90a",
+      "records": 4,
+      "volume_uid": "czarch:za-opava:f54c897c-d72e-11e2-ae19-0019d13f29db"
+    },
+    {
+      "path": "za-opava__gruntovni-kniha-pro-vsi-dlouhomilov-a-medelske-r__6947aabf.jsonl",
+      "sha256": "ac8a9ec3dad569c1ed1bb69d4d0675feaafa9a2d05aabf75d8789e481625316a",
+      "records": 11,
+      "volume_uid": "czarch:za-opava:fd199a85-9476-40cb-aa02-437c07279d9d"
+    },
+    {
+      "path": "za-opava__sig-za-opava-bu-xvi-14__f00ca60b.jsonl",
+      "sha256": "d16783bbd69600fc7238136bb349e9481e8b89abff9269d24533a3eebf27de3e",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:sig-za-opava-bu-xvi-14"
+    },
+    {
+      "path": "za-opava__sig-za-opava-cv-xxiii-3__2b92f844.jsonl",
+      "sha256": "69a1b1ee12fa5e6cc070f391aeafd74d749d743f50be3a361e65352aec502200",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:sig-za-opava-cv-xxiii-3"
+    },
+    {
+      "path": "za-opava__sig-za-opava-fr-ii-12__f74bde5a.jsonl",
+      "sha256": "cf4ac9bd9e956a6d3818eb2432803897a76e27b88af45d9ed6610500729a3ae3",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:sig-za-opava-fr-ii-12"
+    },
+    {
+      "path": "za-opava__sig-za-opava-fr-ii-13__4b644ef1.jsonl",
+      "sha256": "a9a041ab34dba4893e295d4aa3195643075e739ee3d0fa0a0fbed84c46aab6cc",
+      "records": 2,
+      "volume_uid": "czarch:za-opava:sig-za-opava-fr-ii-13"
+    },
+    {
+      "path": "za-opava__n-bludov-18761895-inv-c-7990-sign-su-iv-11__39e2cfac.jsonl",
+      "sha256": "d6044ef9aaedf8af80ca59c0cda502609205f690a08581e594f2f29214a1f18e",
+      "records": 3,
+      "volume_uid": "czarch:za-opava:sig-za-opava-su-iv-11"
+    }
+  ]
+}
