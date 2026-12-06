@@ -1,4 +1,4 @@
-name: Validate Contributions & Privacy Gate
+name: Validate Archive Data & Privacy Gate
 
 on:
   pull_request:
@@ -44,11 +44,11 @@ jobs:
           print("Binary/DB guard OK (0 forbidden files).")
           '
 
-      - name: Validate contributions (Privacy Gate & JSONL schemas)
-        run: python -X utf8 .czarch_tool/czarch.py validate-contributions --dir contributions
+      - name: Validate archive tree (Privacy Gate, <archiv>/<lokace>/<typ> & JSONL schemas)
+        run: python -X utf8 .czarch_tool/czarch.py validate-contributions --dir .
 
-      - name: Dry-import contributions & verify consensus build
+      - name: Dry-import archive data & verify consensus build
         run: |
-          python -X utf8 .czarch_tool/czarch.py --db /tmp/czarch_ci.db import-contributions --dir contributions
+          python -X utf8 .czarch_tool/czarch.py --db /tmp/czarch_ci.db import-contributions --dir .
           python -X utf8 .czarch_tool/czarch.py --db /tmp/czarch_ci.db stats
           rm -f /tmp/czarch_ci.db*

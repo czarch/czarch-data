@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "contributions/**"
+      - "**/*.jsonl"
+      - "manifest.json"
   schedule:
     # Každý 1. den v měsíci v 03:00 UTC
     - cron: "0 3 1 * *"
@@ -45,10 +46,10 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip && pip install -r .czarch_tool/requirements.txt
 
-      - name: Import contributions & recompute consensus
+      - name: Import archive data & recompute consensus
         run: |
           mkdir -p exports/release exports/rocrate
-          python -X utf8 .czarch_tool/czarch.py --db /tmp/czarch_rel.db import-contributions --dir contributions
+          python -X utf8 .czarch_tool/czarch.py --db /tmp/czarch_rel.db import-contributions --dir .
 
       - name: Build public SQLite snapshot
         run: |
