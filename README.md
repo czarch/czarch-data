@@ -8,21 +8,21 @@ Datový repozitář komunity **`czarch`** pro sdílení přepisů českých hist
 
 ---
 
-## Adresářová struktura (archiv → lokace → typ pramene)
+## Adresářová struktura (archiv → typ pramene → lokace)
 
 Data jsou organizována čistě podle archivního pramene – bez dělení na rodokmeny či přispěvatele:
 
 ```text
 <archiv>/
-  <lokace>/
-    <typ>/
+  <typ>/
+    <lokace>/
       <svazek>__<hash>.jsonl
 manifest.json
 ```
 
 * **`<archiv>`:** kanonický kód archivu (`za-opava`, `mza-brno`, `soa-plzen`, `soa-praha`, `soa-zamrsk`, `soa-trebon`, `soa-litomerice`, `ahmp`, `amo-ostrava`, `nacr`, `cuzk`).
-* **`<lokace>`:** normalizovaný název obce, farnosti či katastrálního území (např. `dlouhomilov`, `ceske-petrovice`, `nepomuk`, `bustehrad`, `rozna`).
 * **`<typ>`:** druh archiválie – `matriky`, `scitani`, `gruntovni`, `katastr`, `kroniky`, `ostatni`.
+* **`<lokace>`:** normalizovaný název obce, farnosti či katastrálního území (např. `dlouhomilov`, `ceske-petrovice`, `nepomuk`, `bustehrad`, `rozna`).
 * **`<svazek>__<hash>.jsonl`:** jeden sjednocený JSONL soubor na archivní svazek (`volume`, `landmark` `T0`, `reading`, `verification`). Nezávislost přepisů pro výpočet konsenzu `T2` drží anonymní token `src-<hash>` bez uvedení názvu rodokmenu.
 
 ---
@@ -43,7 +43,7 @@ manifest.json
    python -X utf8 czarch.py export-data
    python -X utf8 czarch.py validate-contributions --dir <cesta-k-czarch-data>
    ```
-3. Otevřete Pull Request s aktualizovanými soubory v `<archiv>/<lokace>/<typ>/` a `manifest.json`.
+3. Otevřete Pull Request s aktualizovanými soubory v `<archiv>/<typ>/<lokace>/` a `manifest.json`.
 
 ---
 
