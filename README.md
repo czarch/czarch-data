@@ -18,11 +18,13 @@ Datový repozitář komunity **`czarch`** pro průběžný sběr přepisů česk
 
 ## Jak přidat vlastní přepisy (3 kroky bez merge konfliktů)
 
-Každý přispěvatel zapisuje výhradně do své podsložky [`contributions/`](contributions/README.md):
+Každý přispěvatel zapisuje výhradně do své podsložky [`contributions/`](contributions/README.md), uvnitř dále rozdělené podle jednotlivých archivů (`za-opava/`, `mza-brno/`, `soa-plzen/`, `soa-praha/`, `soa-zamrsk/` aj.):
 
-1. Lokálně synchronizujte své projekty (`python -X utf8 czarch.py sync-all`).
-2. Vyexportujte čistý append-only balíček pod anonymní přezdívkou:
+1. V lokálním `data_local/projects.json` nastavte své projekty a `"data_repo"` na tento klon repozitáře `czarch-data`.
+2. Spusťte export a validaci `Privacy Gate`:
    ```bash
+   python -X utf8 czarch.py export-data
+   # případně pro jediného přispěvatele:
    python -X utf8 czarch.py contribute --contributor moje-prezdivka --out <cesta-k-czarch-data>/contributions
    python -X utf8 czarch.py validate-contributions --dir <cesta-k-czarch-data>/contributions
    ```
@@ -35,7 +37,7 @@ Každý přispěvatel zapisuje výhradně do své podsložky [`contributions/`](
 Po každém sloučení PR automatizace přepočítá konsenzus (`T1 -> T2` napříč projekty) a vydá veřejný SQLite snapshot `czarch-public.db.gz`:
 
 ```bash
-python -X utf8 czarch.py pull --url https://github.com/czarch/czarch-data/releases/latest/download/czarch-public.db.gz
+python -X utf8 czarch.py pull
 ```
 
 Lokální soukromé záznamy a ruční uzávěry soukromí (`privacy_overrides`) zůstanou při stažení zachovány.

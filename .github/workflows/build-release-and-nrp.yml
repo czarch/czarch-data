@@ -8,8 +8,6 @@ on:
   schedule:
     # Každý 1. den v měsíci v 03:00 UTC
     - cron: "0 3 1 * *"
-  tags:
-    - "v*"
   workflow_dispatch:
     inputs:
       release_version:
