@@ -2,7 +2,11 @@
 
 [![Data License: CC0-1.0](https://img.shields.io/badge/Data_License-CC0--1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-Datový repozitář komunity **`czarch`** pro sdílení přepisů českých historických matrik, sčítacích operátů, gruntovních knih a katastrálních pramenů, automatický výpočet konsenzu (`T0–T4`) a pravidelné vydávání veřejných snapshotů a balíčků **RO-Crate 1.1**.
+Datový repozitář komunity **`czarch`** pro sdílení přepisů **nematričních** českých historických archiválií (**sčítacích operátů, gruntovních knih, katastrálních pramenů, kronik a souvisejících fondů**), automatický výpočet konsenzu (`T0–T4`) a pravidelné vydávání veřejných snapshotů a balíčků **RO-Crate 1.1**.
+
+> **Dělba práce v komunitě („jedno místo pro čtení“):**
+> * Přepisy **matrik** (`N`, `O`, `Z`) patří přímo do [`pe-pan/matriky-index`](https://github.com/pe-pan/matriky-index) (`CC BY 4.0`) a navigační body (`T0`) do [`ondrnovy/mapa-matrik`](https://github.com/ondrnovy/mapa-matrik) (`CC0-1.0`) — generuje je příkaz `czarch.py export-upstream --validate`.
+> * Tento repozitář **`czarch-data`** (`CC0-1.0`) doplňuje vrstvu o **nematriční archiválie** (`scitani`, `gruntovni`, `katastr`, `kroniky`, `ostatni`) a neduplikuje matriční index.
 
 * **Zdrojový kód nástroje (`czarch.py`, MCP, Korektovna, adaptéry):** https://github.com/czarch/czarch-commons
 
@@ -20,8 +24,8 @@ Data jsou organizována čistě podle archivního pramene – bez dělení na ro
 manifest.json
 ```
 
-* **`<archiv>`:** kanonický kód archivu (`za-opava`, `mza-brno`, `soa-plzen`, `soa-praha`, `soa-zamrsk`, `soa-trebon`, `soa-litomerice`, `ahmp`, `amo-ostrava`, `nacr`, `cuzk`).
-* **`<typ>`:** druh archiválie – `matriky`, `scitani`, `gruntovni`, `katastr`, `kroniky`, `ostatni`.
+* **`<archiv>`:** kanonický kód archivu (`za-opava`, `mza-brno`, `soa-plzen`, `soa-zamrsk`, `amo-ostrava`, `cuzk`, příp. `soa-praha`, `soa-trebon`, `soa-litomerice`, `ahmp`, `nacr`).
+* **`<typ>`:** druh nematriční archiválie – `scitani`, `gruntovni`, `katastr`, `kroniky`, `ostatni` (schéma technicky podporuje i `matriky`, které jsou ale podle domluvy v `projects.json` vyřazeny volbou `"excluded_data_repo_types": ["matriky"]`).
 * **`<lokace>`:** normalizovaný název obce, farnosti či katastrálního území (např. `dlouhomilov`, `ceske-petrovice`, `nepomuk`, `bustehrad`, `rozna`).
 * **`<svazek>__<hash>.jsonl`:** jeden sjednocený JSONL soubor na archivní svazek (`volume`, `landmark` `T0`, `reading`, `verification`). Nezávislost přepisů pro výpočet konsenzu `T2` drží anonymní token `src-<hash>` bez uvedení názvu rodokmenu.
 
