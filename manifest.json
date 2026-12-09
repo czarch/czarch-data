@@ -2,11 +2,11 @@
   "schema": 2,
   "layout": "archive-type-location",
   "license": "CC0-1.0",
-  "generated_at": "2026-12-09T13:26:02+00:00",
+  "generated_at": "2026-12-09T15:40:27+00:00",
   "counts": {
     "volumes": 83,
     "landmarks": 223,
-    "readings": 1242,
+    "readings": 2362,
     "verifications": 0,
     "skipped_privacy": 0,
     "skipped_excluded_types": 197,
@@ -68,7 +68,7 @@
     "za-opava": {
       "volumes": 61,
       "landmarks": 196,
-      "readings": 914,
+      "readings": 2034,
       "verifications": 0,
       "types": {
         "gruntovni": 5,
@@ -92,7 +92,7 @@
       "archive_code": "cuzk",
       "location": "dlouhomilov",
       "source_type": "katastr",
-      "sha256": "bc9f423a6de664a33a50bab1dfeb4d87aaa9330fee6099304049eda9d43554ca",
+      "sha256": "bbd4bd44021c156ba17339d14fa029ee1eadf4f2733c9ba1f3f43e0cac949b8a",
       "records": 3,
       "volume_uid": "czarch:cuzk:uazk-cuzk-cisarsky-otisk-1834-k-u-lomigsdorf-sign-mor1026183"
     },
@@ -101,7 +101,7 @@
       "archive_code": "mza-brno",
       "location": "dlouhomilov",
       "source_type": "katastr",
-      "sha256": "ebfaff4f07020e4b1ea98bdbddf2a01fa135d67a9fed5a8436cc2e6b4be6cc2b",
+      "sha256": "cbdba7018ae9543bc60356c396cd5bd43ffe9f044f15a8fd495b9583e7bc9097",
       "records": 6,
       "volume_uid": "czarch:mza-brno:d4a61780-da2e-4276-89f2-5d47d83230ba"
     },
@@ -119,7 +119,7 @@
       "archive_code": "mza-brno",
       "location": "dlouhomilov",
       "source_type": "katastr",
-      "sha256": "8bc4092e006eb270cc0a0a96b1e9a236375eb7fc0daf91330babea67eaab4758",
+      "sha256": "f0434125023aafb0c6b8147b61747a2b829868244137f81c306d418853e44ce9",
       "records": 3,
       "volume_uid": "czarch:mza-brno:5a87932f-15c7-40be-a2c6-15f211a21866"
     },
@@ -137,7 +137,7 @@
       "archive_code": "mza-brno",
       "location": "dlouhomilov",
       "source_type": "ostatni",
-      "sha256": "2fcfb207d570638d3635f26ba8468a1ac91f113cad3c57034487a9ee635f0c80",
+      "sha256": "0aaeb850012c18e6f963813d953aa37fe0073a5a7f2225e74360da01ea1db5af",
       "records": 2,
       "volume_uid": "czarch:mza-brno:a1c55c94-a46d-471e-8c14-58a8a3ac4390"
     },
@@ -146,7 +146,7 @@
       "archive_code": "mza-brno",
       "location": "medelske",
       "source_type": "ostatni",
-      "sha256": "991811bbf34a064d5ee9d283d761e9aaf76165c8587c3c63a2e294ebe18c662e",
+      "sha256": "f21d167f6a112f77cd86628849b2db7d55ed0d389d5fe4cfc3e1c046127ac394",
       "records": 3,
       "volume_uid": "czarch:mza-brno:d6c753db-2245-43bb-8311-59e640135577"
     },
@@ -281,7 +281,7 @@
       "archive_code": "za-opava",
       "location": "benkov",
       "source_type": "gruntovni",
-      "sha256": "8feb78b8d2e164f8dfcefc205c9148f7f81767819e14ef699219bce1a2f2b670",
+      "sha256": "d910b5b55b567be9ce188b76cf9db56da3601763896873e27b5c64c1f69c1401",
       "records": 3,
       "volume_uid": "czarch:za-opava:grunt-benkov-1617-1879"
     },
@@ -290,7 +290,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "gruntovni",
-      "sha256": "69ba2fec68df08e600e51ebe322c5756aa635fdcc92b4c6b5dc83e24c5549563",
+      "sha256": "1aeafa807f2d9a8bc441dcd94b5ba7f02fc686e988639b2f1a5cc218d7edda04",
       "records": 32,
       "volume_uid": "czarch:za-opava:9ddc16fe-0b41-4f44-bd51-766a100eb509"
     },
@@ -299,7 +299,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "gruntovni",
-      "sha256": "dca1aede7e055055fdec83c287f95d1e5abd979f27becd7a1d0c84ebb43c1cc5",
+      "sha256": "fade65d65fdb411eefb5dc0601624210dfc397ccb7cfe8b48ac1a0720c0fdb8f",
       "records": 16,
       "volume_uid": "czarch:za-opava:d2b0d17b-5e81-4076-99a4-c71f0074b46b"
     },
@@ -308,7 +308,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "gruntovni",
-      "sha256": "0ca8f5644e15711d1f7565a3d6ec0cc42a6220732a1e328e02ee9f81e77ec944",
+      "sha256": "105619ae0755d960fd481aec1e6f403fb324f90b36c193051819cc44e2cc5e1e",
       "records": 20,
       "volume_uid": "czarch:za-opava:fd199a85-9476-40cb-aa02-437c07279d9d"
     },
@@ -326,7 +326,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "ostatni",
-      "sha256": "f1924fc938a402c1141002c095562930e8514ea417f14d0f847b4d9dd2cf3dd4",
+      "sha256": "476516f3f1e239a2612d0caf2641b19ede6264446b5c668e2256960644339a6f",
       "records": 2,
       "volume_uid": "czarch:za-opava:s-kohout-2009-s-2021-zao-olomouc-ako-sign-g1-kt-4617"
     },
@@ -335,8 +335,8 @@
       "archive_code": "za-opava",
       "location": "benkov",
       "source_type": "scitani",
-      "sha256": "ee158ae55c800f08b9eb96a76d0595d305e61b39c1229d34ed6da5be4bba6e6c",
-      "records": 45,
+      "sha256": "b0a9ea1da25b425f57b0b63148feefcab5abca31a9662d484382aa0b75b36d34",
+      "records": 397,
       "volume_uid": "czarch:za-opava:inv-za-opava-934"
     },
     {
@@ -344,7 +344,7 @@
       "archive_code": "za-opava",
       "location": "benkov",
       "source_type": "scitani",
-      "sha256": "eb1816065fb7dd973378b943e74847e5e49eda6e837e289db20c93e96f64fd23",
+      "sha256": "dd45460bbc8c7969208eadd54163730dbcaa278c8682742ebee0f76d8d1ca4ea",
       "records": 46,
       "volume_uid": "czarch:za-opava:census-1910-benkov"
     },
@@ -353,7 +353,7 @@
       "archive_code": "za-opava",
       "location": "benkov",
       "source_type": "scitani",
-      "sha256": "f2c77cf91cdaff923d4a2c2231867809d373fe56f6f97676b6dfb0d8cad34971",
+      "sha256": "c5081c9ef9393e11178a80e11bda196e61fd45bc9c21c0f7f27e7b3da148c531",
       "records": 46,
       "volume_uid": "czarch:za-opava:census-1921-benkov"
     },
@@ -362,7 +362,7 @@
       "archive_code": "za-opava",
       "location": "benkov",
       "source_type": "scitani",
-      "sha256": "0b430e4d3e7b0d551b1d6803d485cc656197571bc9ff39ee758a3f4b62d4f160",
+      "sha256": "e736662089719e068d04dd281a0c20d41bc050106f75b3bc1c5f98d5df39cdbc",
       "records": 44,
       "volume_uid": "czarch:za-opava:census-1900-benkov"
     },
@@ -371,7 +371,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "6f7eabf7b8fb43fc447e7ea76dbd60dc99941252b31cc67e0347accd46534256",
+      "sha256": "5e992d51bd84fbbf51d4aab5ab6d51a7be8e783de3cba3690b3d567a238316d0",
       "records": 114,
       "volume_uid": "czarch:za-opava:inv-za-opava-1560"
     },
@@ -380,7 +380,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "8348ab27ae8b1f2f15d1ba792b6293afa8a981077f4dd144163ff7f03eb5ddde",
+      "sha256": "884b38c86d047265b77494e764966991d1fe0b01d41249fb0e2620cba90e8971",
       "records": 14,
       "volume_uid": "czarch:za-opava:91c1e53c-cd06-11e2-ae0e-0019d13f29db"
     },
@@ -389,7 +389,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "57e501f4eb9bb96c20565393b9febb0afad5b95e9caffb0b054b73695104fd78",
+      "sha256": "975da09641f020041134e6eb78f8e22c4232c34adf241d258d07f2549fda5c34",
       "records": 15,
       "volume_uid": "czarch:za-opava:ecb9e72e-cdd2-11e2-ae0f-0019d13f29db"
     },
@@ -398,7 +398,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "ec9454bc19f274cf831d53b638abb6cc5b0c2b2e951a12e65d3c6dce342da267",
+      "sha256": "4c0be25ff6a3cc83be35c79b8b12d80c785a81bed3c936675c165d9d220914e5",
       "records": 115,
       "volume_uid": "czarch:za-opava:8dbb29d6-d345-11e2-ae15-0019d13f29db"
     },
@@ -407,7 +407,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "776b75e08666c5e52deeffa64c6d7f6459c7b679e2c0ef9d17062ff094f87fc1",
+      "sha256": "d5c12d27bdf382f42e8f02332ff9ee196257c78a0874e015509b807d8192dc8d",
       "records": 198,
       "volume_uid": "czarch:za-opava:f54c897c-d72e-11e2-ae19-0019d13f29db"
     },
@@ -416,7 +416,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "26aef92f600c55e458c5da4bdd82fbfad4570e0665940d136f9cd7fd04c12cfc",
+      "sha256": "2fb8e1f0fe95fe3a587e7c2644ed29ba77b14a20ac461133e525a8c4e0e6c2cf",
       "records": 206,
       "volume_uid": "czarch:za-opava:d36c5f62-da62-11e2-ae1c-0019d13f29db"
     },
@@ -425,7 +425,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "a57a842c8b5da4da5f168ea8897bfc42da66f7402de2e788e036371847d03566",
+      "sha256": "e8b53269b9f846ce04c959afee8d67b6046bab07acf5809df824428f9db8f6af",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1852-dlouhomilov"
     },
@@ -434,7 +434,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "7843f3ea532b6455531955edc185fc6fd5090b965bc23a1bdb89b4e50e6a3a4b",
+      "sha256": "7d7c5bb61833d81d327a0b79b020edebd69a60a77d0975fbfafeeeaf62df31a2",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1850-dlouhomilov"
     },
@@ -443,7 +443,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "6264754f97e6ea4427ebfa15bd26950415ae7c85a1ae6006b2b2a4b36435d3ae",
+      "sha256": "2ff0b3257100c3386ba1abe8f1865c4a771669aff3af83b8cfc6d4965c248835",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1914-dlouhomilov"
     },
@@ -452,7 +452,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "f42d75dedb5369eb2eeada02c3e79c453a9577695cd5584a4e8260cd1a19fd9e",
+      "sha256": "36b417f4e935f3084c86694399ce51763d1ae71c1485a85e952836f4bc9698b1",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1840-dlouhomilov"
     },
@@ -461,7 +461,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "9c5d77a8133f55eaf009b94443f925ee48c2dac6868a2f76e6ac4d110de3f230",
+      "sha256": "7528b08d127896868a104db96c3dfd59b63e329bba3402d92e9212c5e4823388",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1874-dlouhomilov"
     },
@@ -470,7 +470,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "0f20aaea6cf633590f7b072383b9a1c595e68f7cf59e9f8721c8316b30fce0d6",
+      "sha256": "d4d080bb91e4c86100be18b4f21ed4b40a8028889f58ed9adbbeea2de65ac84b",
       "records": 4,
       "volume_uid": "czarch:za-opava:census-1885-dlouhomilov"
     },
@@ -479,7 +479,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "bfb3ef01fb7dd7e1d9688d6fc44fb632f3eee6a2a0a32686546de04686177dd0",
+      "sha256": "4a5a72466c0d2211abf6c24a14d22faebfd6d00c6cfed47b35cc723b147f144d",
       "records": 4,
       "volume_uid": "czarch:za-opava:census-1853-dlouhomilov"
     },
@@ -488,7 +488,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "711119332d7ed7d62b04b18d3e73592480aa0ff4c9f356340e9ef9c479fe265c",
+      "sha256": "2d3cffca86a35c34c91c093ed2a0876772471e9436ac3fd32881b1b4a3c08ab9",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1845-dlouhomilov"
     },
@@ -497,7 +497,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "c85f7734f93e29f254baab0ce189f6fbef1bdfbd3f31efa7fa69439efda88278",
+      "sha256": "3cd97e585c414b74fd96e056acd924e8160f509b580328ffc72ba31955e031f2",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1864-dlouhomilov"
     },
@@ -506,7 +506,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "a81f886a6e905cf7eb9cbcefb17bef0c17e7c5c89dd5290c1cd8cee874fad89c",
+      "sha256": "55e2cfbfacffcf59a0258e8d39b25ddb80a673ffabc34a052cbfc3266f12bedb",
       "records": 6,
       "volume_uid": "czarch:za-opava:census-1865-dlouhomilov"
     },
@@ -515,7 +515,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "e9046197002b81b1ef841a7b283314e0738a3334ce26e6b0017de2e169b6e996",
+      "sha256": "06997c9bf2786c7a351cde8ded18f92e7afaa8bf352abe5f248ed85de56fcdf1",
       "records": 4,
       "volume_uid": "czarch:za-opava:census-1882-dlouhomilov"
     },
@@ -524,7 +524,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "bd0579c315af84d403dff458f0b2344ef8a9c150042e35ebb26637291c0cd68e",
+      "sha256": "eb0f9de221a72466f3305c340c6ccf55b9ee99e41333728b4bdeec462dc7b05e",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1868-dlouhomilov"
     },
@@ -533,7 +533,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "b3ee938354a87fcde9bc9765f717d5ed57f3f748078b96ebb436839f0f6a6f9d",
+      "sha256": "df191ed304c26aa1dd5410e483433e8ee04de422f46322ce3c6bce422f4100d5",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1848-dlouhomilov"
     },
@@ -542,7 +542,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "525021449dce3b66bfee62a7584829edf627da5bf8ec7c6c66cc67d80a2f33f2",
+      "sha256": "d37407f93ef2a2133c3162c2ea163230d637ab53a33b71b682fa487cdd7e44af",
       "records": 5,
       "volume_uid": "czarch:za-opava:census-1872-dlouhomilov"
     },
@@ -551,7 +551,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "7353a009697c523c2153638e208c568288a4df45da40d19cdbdff59804d9b8f6",
+      "sha256": "fc8183d89b04c2a29217cdf5f4e4eb4d759f00280c098e22e6819f9c59ba3823",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1854-dlouhomilov"
     },
@@ -560,7 +560,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "3e8999a1999837c45e49928796b84c430e5c5d17c02bcc6df8fcf74de6a5681d",
+      "sha256": "7a7ee1f4486feb213faff8292f27b281ff36cec74f7152bf570e0419891df737",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1856-dlouhomilov"
     },
@@ -569,7 +569,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "782e326a78a7b8dc5772bc1b80f55ef2580af643655eaa6ba26f9f36d247cdf3",
+      "sha256": "5d7c69c5802558a1855dd00465df9da5f414d1eef41a0c1c28a94aad0f1e4550",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1876-dlouhomilov"
     },
@@ -578,7 +578,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "42f91b999614e43b291798ffed000c3de19caa01b32c3047bc585f3235a3bb2e",
+      "sha256": "1db75b1c40fc6f013424814a5b1ed8f608394be758b1772b5b69680cd3ddbb2d",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1870-dlouhomilov"
     },
@@ -587,7 +587,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "7b549e267c0f0755326fd159a9c0ff3823bf2c8c70c3096a5111f80612c982b5",
+      "sha256": "54f98bbc221a3b71f8b5bd7e2b67b74bdd3a57def48d4f8419aea03df30df206",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1891-dlouhomilov"
     },
@@ -596,7 +596,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "744602a7ce597a49abdd4e67f8ff559f376ee4e74883f24da4ac3365586c8ba8",
+      "sha256": "c78e0ccbcc88eb95144665f47ac25bc106c1d6615fd14c65abab3776b4cedc0d",
       "records": 5,
       "volume_uid": "czarch:za-opava:census-1863-dlouhomilov"
     },
@@ -605,7 +605,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "2d10fa2c3a6cade2f78af0d7bed3d8f586632bb097f2349c1578eb44eccb9f64",
+      "sha256": "256cda6e8a24f9bd12e842308551962852a1990e316f9a38828f99278c5bbf2f",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1905-dlouhomilov"
     },
@@ -614,7 +614,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "ebb6ec5f372b997c93ac653f5f271b88e583d271870c606edc13008316c10ad2",
+      "sha256": "795bbb3ff672b3381cdce0ebb9e2707c1504bea9a3328b065a1a6f4f1151533a",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1888-dlouhomilov"
     },
@@ -623,7 +623,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "fcc0f40d507583ca4d21708567f2fedd812b1f097c533664a40a87c61c9ed058",
+      "sha256": "e342a41a227323ab54bbb42ceee9491b7134f500866fa3ff81fc9d2a0dfb2738",
       "records": 5,
       "volume_uid": "czarch:za-opava:census-1881-dlouhomilov"
     },
@@ -632,7 +632,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "c327f6152d2d41f9b2152aec14d4fb9817c823f4b8773ea427f2cce1508e2485",
+      "sha256": "3c835488f74c390a762c2b8e66dbceb43a5935cc604e3fb49a43f631b94dfdcf",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1871-dlouhomilov"
     },
@@ -641,7 +641,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "a504744eb0d15f3b4177bedab9c96fbe477b2ace037770cc07589476a18070ef",
+      "sha256": "d7eb8de6c3ea604ce674285574a760dbe813b9252900123fe9e1eabec5c18db8",
       "records": 4,
       "volume_uid": "czarch:za-opava:census-1887-dlouhomilov"
     },
@@ -650,7 +650,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "4860faae6d1e74003b4234604b67310c7af9b037b9cfb4d58f5663832541ad73",
+      "sha256": "ee19814304110be4d82f02ed2ff8aabb5986bd0b75bf27401c86d3f555cd0d38",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1878-dlouhomilov"
     },
@@ -659,7 +659,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "2e11d7ac920642a1f95d4edbc1892892157e270227dd4bb0542bf409691f0226",
+      "sha256": "40bbe61b2212871d3811ff02671645ac8e4982259d68632affea855865a8a8b7",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1866-dlouhomilov"
     },
@@ -668,7 +668,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "b70c2166aca65dc8178b90a4172d3f4114d0af66171a195c9133a9fd5a0ff4d8",
+      "sha256": "064f73b0c544d1daae517ac7802c0ef301c254be5ad030ac06096cf8b57cd5d4",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1884-dlouhomilov"
     },
@@ -677,7 +677,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "124dc2becc90c0278ce8cb667b441cb6c185264ee9e48c3a05a8dd0d03d7273f",
+      "sha256": "48b094b95f9123bfd83bfb0ca83c9f53e040ce0de471fa98824083387d0e0ec7",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1893-dlouhomilov"
     },
@@ -686,7 +686,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "1b841a30c1e87eee6f19e69952153e9489821dbb7a92634b928af0295b080916",
+      "sha256": "08777d46368ed9ec28e992d7e7dd68426ff346fc6e7e92af4a1fe96bcbb4794e",
       "records": 4,
       "volume_uid": "czarch:za-opava:census-1873-dlouhomilov"
     },
@@ -695,7 +695,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "aa44f09c46a1b4280bcee9eb0e305c6c442cf05f09776952ccdd02ee6f508f7b",
+      "sha256": "fb9a079ae9cc5c22c2ed02783c63bea7e77471ad18adffe37a8b4242d0f975ac",
       "records": 6,
       "volume_uid": "czarch:za-opava:census-1883-dlouhomilov"
     },
@@ -704,7 +704,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "27e2ef7854ab11901b93a5438801a3d3b693ba9c149dec355a760495451cbafb",
+      "sha256": "d4967545140e4d29fe4a4379ec72fe0f9a5525cdaa24fceb33c462ada06340f2",
       "records": 7,
       "volume_uid": "czarch:za-opava:census-1859-dlouhomilov"
     },
@@ -713,7 +713,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "aab3ced3c8a601ebf8e6f22ed5ee5b061d60a702d054719dd47b970473e461c7",
+      "sha256": "8a972025dff6b887d8e975d7cb781a1120a4d20c7c04fb10200d88bd527fdfd3",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1886-dlouhomilov"
     },
@@ -722,7 +722,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "a66fee4f412c2429a6571c3103b8462c1c554410c54ef58db8525f3793a67a83",
+      "sha256": "dc148a98bee2f3f438d56b77e516e316c3ea392f49abf9beff3df7a8ff49918e",
       "records": 4,
       "volume_uid": "czarch:za-opava:census-1862-dlouhomilov"
     },
@@ -731,7 +731,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "c3650df7dee127df7e467df58b169516297156570b40eb1114cfae1ea4a3a3e4",
+      "sha256": "f79564dcb69e309f12d7eacb8158bdc8a3439f372d0a2357a49e79dc648645fc",
       "records": 9,
       "volume_uid": "czarch:za-opava:census-1860-dlouhomilov"
     },
@@ -740,7 +740,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "e0ec2cb890ffebe3b22f71a03fd7ccf7ab12e63d9211c282f1cda650575a61a3",
+      "sha256": "534ce56e5f5db4c33c619975090d2c11c9295981e956e22a5c7874ce8e191399",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1841-dlouhomilov"
     },
@@ -749,7 +749,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "4fd75896622ce9c776c0eb04e9e475dec78179f306ade49e6e829143e7f905c5",
+      "sha256": "ddf87bfccec04e9aa71f49eabb70e791a07ca7e3ab49277ad4afd1fd18fe2612",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1855-dlouhomilov"
     },
@@ -758,7 +758,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "605fe01a5bceb51a5bfc0a1d4e4333bf089eac38f54118f61c42e48fc63a2fd7",
+      "sha256": "dde2deb0fee07d9fde32796b543acf57d8944cc1bad417ec5b428bcad74d24fd",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1842-dlouhomilov"
     },
@@ -767,7 +767,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "4495b42bc3e05e45c3cda51484b7b1dc5f42327cc072437b9c98871b040d5cea",
+      "sha256": "0bbbb002c6564e56eb053e2ca1157d97605e48376c0416e0a7926c8bd0ae6333",
       "records": 2,
       "volume_uid": "czarch:za-opava:census-1889-dlouhomilov"
     },
@@ -776,7 +776,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "69ca04cfef80c2b3d4bcce7e0a3b0a12d124b430dbe86f327f144280243b8a91",
+      "sha256": "87317dbea6b84c95131d75e80dc29f6b9be455d16221ddff00c4178c26f009fc",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1849-dlouhomilov"
     },
@@ -785,7 +785,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "4599bbd5d2fdd4779b9d6359388c91da91eb54475a3489e54e9efd67908edcbd",
+      "sha256": "a3ebecbd2345891b0e05ac5628030d0e6702237be986462477c16c695590d7f9",
       "records": 3,
       "volume_uid": "czarch:za-opava:census-1820-dlouhomilov"
     },
@@ -794,7 +794,7 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "0fffa85df9ff4adc74448338075ba093355b25de09830a232a2a061ec35237dd",
+      "sha256": "c36df07a68a67c8369b426cef9bf6cae9c2387b8d53123811ec26a4f776ce8c5",
       "records": 4,
       "volume_uid": "czarch:za-opava:census-1879-dlouhomilov"
     },
@@ -812,8 +812,8 @@
       "archive_code": "za-opava",
       "location": "dlouhomilov",
       "source_type": "scitani",
-      "sha256": "cae57454d0a1d62ff304b83187700ad606dc41fbea397bc52580f313039c8bb4",
-      "records": 108,
+      "sha256": "7be13714d4814411af97c26adc448b6a3d5a27ddc68f60f917867deb2ce7ea98",
+      "records": 876,
       "volume_uid": "czarch:za-opava:census-1880-dlouhomilov"
     },
     {
