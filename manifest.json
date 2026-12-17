@@ -2,45 +2,45 @@
   "schema": 2,
   "layout": "archive-type-location",
   "license": "CC0-1.0",
-  "generated_at": "2026-12-09T15:40:27+00:00",
+  "generated_at": "2026-12-17T14:20:02+00:00",
   "counts": {
-    "volumes": 83,
-    "landmarks": 223,
-    "readings": 2362,
+    "volumes": 0,
+    "landmarks": 0,
+    "readings": 0,
     "verifications": 0,
-    "skipped_privacy": 0,
-    "skipped_excluded_types": 197,
+    "skipped_privacy": 417,
+    "skipped_excluded_types": 20,
     "locations": 15,
     "types": {
       "gruntovni": 5,
       "katastr": 5,
       "ostatni": 3,
-      "scitani": 70
+      "scitani": 73
     }
   },
   "archives": {
     "amo-ostrava": {
-      "volumes": 1,
-      "landmarks": 1,
-      "readings": 1,
+      "volumes": 0,
+      "landmarks": 0,
+      "readings": 0,
       "verifications": 0,
       "types": {
         "scitani": 1
       }
     },
     "cuzk": {
-      "volumes": 1,
+      "volumes": 0,
       "landmarks": 0,
-      "readings": 2,
+      "readings": 0,
       "verifications": 0,
       "types": {
         "katastr": 1
       }
     },
     "mza-brno": {
-      "volumes": 6,
+      "volumes": 0,
       "landmarks": 0,
-      "readings": 12,
+      "readings": 0,
       "verifications": 0,
       "types": {
         "katastr": 4,
@@ -48,27 +48,27 @@
       }
     },
     "soa-plzen": {
-      "volumes": 9,
-      "landmarks": 4,
-      "readings": 9,
+      "volumes": 0,
+      "landmarks": 0,
+      "readings": 0,
       "verifications": 0,
       "types": {
         "scitani": 9
       }
     },
     "soa-zamrsk": {
-      "volumes": 5,
-      "landmarks": 22,
-      "readings": 304,
+      "volumes": 0,
+      "landmarks": 0,
+      "readings": 0,
       "verifications": 0,
       "types": {
-        "scitani": 5
+        "scitani": 8
       }
     },
     "za-opava": {
-      "volumes": 61,
-      "landmarks": 196,
-      "readings": 2034,
+      "volumes": 0,
+      "landmarks": 0,
+      "readings": 0,
       "verifications": 0,
       "types": {
         "gruntovni": 5,
@@ -77,6 +77,9 @@
       }
     }
   },
+  "excluded_types": [
+    "matriky"
+  ],
   "files": [
     {
       "path": "amo-ostrava/scitani/zabreh-nad-odrou/scitani-lidu-1921-zabreh-nad-odrou-osada-hulvaky__9fd10bee.jsonl",
@@ -236,8 +239,8 @@
       "archive_code": "soa-zamrsk",
       "location": "ceske-petrovice",
       "source_type": "scitani",
-      "sha256": "e20ad2003cfef4536d75aab308d697a596cc2316a88585c7398c8286c169750e",
-      "records": 17,
+      "sha256": "2fc23780f1c47dc19d1853f419330e483120fe1afa357cac140a32e8396453c0",
+      "records": 53,
       "volume_uid": "czarch:soa-zamrsk:197cb94c-11c1-46db-958e-17538da057dc"
     },
     {
@@ -245,16 +248,43 @@
       "archive_code": "soa-zamrsk",
       "location": "ceske-petrovice",
       "source_type": "scitani",
-      "sha256": "2440cc8ff800b8409f2fad67fccc41ddd2f289a3a817f1e059928986c0e656cb",
-      "records": 18,
+      "sha256": "03e0da83ac2e6d94d77a0a549bb66e499b58fefa759bd99438e3757554cfb200",
+      "records": 110,
       "volume_uid": "czarch:soa-zamrsk:53fdd5ce-657b-4c09-a49d-4a5b17401057"
+    },
+    {
+      "path": "soa-zamrsk/scitani/ceske-petrovice/scitani-1880-ceske-petrovice-inv-c-101__12f07911.jsonl",
+      "archive_code": "soa-zamrsk",
+      "location": "ceske-petrovice",
+      "source_type": "scitani",
+      "sha256": "1c1870906b8a0f1a0d45c8d4ffcc3617032a4597134981b2005d6b9c28a32a9d",
+      "records": 163,
+      "volume_uid": "czarch:soa-zamrsk:2160547c-5880-4444-b4ea-66af44ece0b7"
+    },
+    {
+      "path": "soa-zamrsk/scitani/ceske-petrovice/scitani-1890-ceske-petrovice-inv-c-209__370045d1.jsonl",
+      "archive_code": "soa-zamrsk",
+      "location": "ceske-petrovice",
+      "source_type": "scitani",
+      "sha256": "7566a75b1ce7fc1aafdc767cacea47302c99d525c30a53ae52cdf4638146bf27",
+      "records": 159,
+      "volume_uid": "czarch:soa-zamrsk:d1817bb5-927a-42ec-b38e-ca5b7509cc5b"
+    },
+    {
+      "path": "soa-zamrsk/scitani/ceske-petrovice/scitani-1900-ceske-petrovice-inv-c-315__90c11d92.jsonl",
+      "archive_code": "soa-zamrsk",
+      "location": "ceske-petrovice",
+      "source_type": "scitani",
+      "sha256": "64d93bec98c7677357f90c6fd2ed07e843911ed0a50705daca0ec7c04539baaf",
+      "records": 147,
+      "volume_uid": "czarch:soa-zamrsk:649d7dba-1d81-4216-8ba3-f6d8e298c8f9"
     },
     {
       "path": "soa-zamrsk/scitani/ceske-petrovice/scitani-1910-ceske-petrovice-prehled-obyvatelstv__21c27cde.jsonl",
       "archive_code": "soa-zamrsk",
       "location": "ceske-petrovice",
       "source_type": "scitani",
-      "sha256": "1622b1536251f578cbf33960e2f2aa61312796ffa6dea4489b26164c91ff00b6",
+      "sha256": "d83c06ff2378ea5cbc3e4965b5091d10c9d14fcfcafe68338089fd9ed44e0fad",
       "records": 148,
       "volume_uid": "czarch:soa-zamrsk:01a84c3a-5bb8-407e-965f-59ab75ff1a6e"
     },
@@ -272,7 +302,7 @@
       "archive_code": "soa-zamrsk",
       "location": "ceske-petrovice",
       "source_type": "scitani",
-      "sha256": "ff40435766fcafe26510072f1706958d55e8c65ea4de2e19f64b118884d707a2",
+      "sha256": "115177d596c8adba05ed20e8003d445312ea237219908a5e44a2c97c53123366",
       "records": 146,
       "volume_uid": "czarch:soa-zamrsk:f60944b0-189c-4af2-a4c9-705055a84f4e"
     },
@@ -825,8 +855,5 @@
       "records": 3,
       "volume_uid": "czarch:za-opava:3759cdaa-dc95-11e2-ae1d-0019d13f29db"
     }
-  ],
-  "excluded_types": [
-    "matriky"
   ]
 }
